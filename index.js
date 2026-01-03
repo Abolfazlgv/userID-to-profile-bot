@@ -15,7 +15,7 @@ const bot = new TelegramBot(TOKEN);
 const WEBHOOK_PATH = `/bot${TOKEN}`;
 
 // set webhook (Render URL بعداً ست میشه)
-bot.setWebHook(`https://YOUR_RENDER_URL.onrender.com${WEBHOOK_PATH}`);
+bot.setWebHook(`https://userid-to-profile-bot.onrender.com${WEBHOOK_PATH}`);
 
 // receive updates
 app.post(WEBHOOK_PATH, (req, res) => {
